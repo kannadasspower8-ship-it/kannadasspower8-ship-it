@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="BANNER.png" width="100%" />
+</p>
+
+
 # Hi, I'm Kannadass 👋
 
 ## AI Web Developer
