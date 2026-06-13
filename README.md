@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Kannadass 👋
 
-<!--
-**kannadasspower8-ship-it/kannadasspower8-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Web Developer
 
-Here are some ideas to get you started:
+I build modern business websites using AI-powered workflows and focus on helping local businesses establish a strong online presence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+
+* Business Website Development
+* AI-Assisted Web Development
+* Search Engine Optimization (SEO)
+* Google Search Console Setup
+* Google Analytics Integration
+* Local Business Website Solutions
+* Mobile Responsive Design
+
+### Featured Projects
+
+#### ROXY Interiors & Exteriors
+
+Professional business website with local SEO optimization.
+
+🌐 https://roxyinteriors.in
+
+#### Thangaraj Catering
+
+Modern catering business website with SEO and mobile optimization.
+
+🌐 https://thangarajcatering.com
+
+### Technologies & Tools
+
+* AI Development Tools
+* HTML
+* CSS
+* JavaScript
+* GitHub
+* Google Search Console
+* Google Analytics
+* SEO Optimization
+
+### Currently
+
+* Building websites for local businesses
+* Learning advanced web development
+* Expanding freelance web development services
+
+### Contact
+
+📧 [kannadasspower8@gmail.com](mailto:kannadasspower8@gmail.com)
+
+🌐 https://roxyinteriors.in
+
+Thanks for visiting my profile!
